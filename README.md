@@ -3,13 +3,14 @@
 Documentation, architecture, and configuration snapshots for my self-hosted homelab
 
 ### 📍 Current Status
-*   **Latest Snapshot:** [June 2026](snapshot_june/2026-06-04.md)
-*   **Last Updated:** 2026-06-07
+*   **Latest Snapshot:** [December 2026](snapshot_december/2026-12-07.md)
+*   **Last Updated:** 2026-12-07
 
 ---
 
 ### 📚 History
 *   [April 2026](snapshot_april/2026-04-04.md)
+*   [June 2026](snapshot_june/2026-06-04.md)
 
 ---
 
